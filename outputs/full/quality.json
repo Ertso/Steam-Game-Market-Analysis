@@ -1,0 +1,10 @@
+{
+  "input_rows": 155369,
+  "invalid_identity_removed": 4,
+  "duplicates_removed": 0,
+  "non_game_name_matches_removed": 8232,
+  "output_rows": 147133,
+  "missing_price": 0,
+  "missing_review_ratio": 63967,
+  "missing_owner_estimate": 36637
+}

@@ -1,0 +1,10 @@
+{
+  "input_rows": 18,
+  "invalid_identity_removed": 0,
+  "duplicates_removed": 0,
+  "non_game_name_matches_removed": 0,
+  "output_rows": 18,
+  "missing_price": 0,
+  "missing_review_ratio": 0,
+  "missing_owner_estimate": 0
+}
